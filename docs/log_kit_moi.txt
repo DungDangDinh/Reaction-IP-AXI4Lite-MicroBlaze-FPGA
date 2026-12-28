@@ -1,0 +1,53 @@
+
+Connected to COM8 at 9600
+
+
+
+==============================================
+  DO THOI GIAN PHAN XA - REACTION IP (us)
+  LED: LD4 (H5) | Nut nhan: BTN0 (D9)
+  REACTION_BASE = 0x44A00000
+  Gui phim bat ky de choi | Gui 'r' de reset
+==============================================
+
+[Luot 1] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+
+  [KQ] Thoi gian phan xa: 1115972 us (1115.972 ms)
+
+  [Thong ke 1 luot] Min: 1115972 us | Max: 1115972 us | TB: 1115972 us
+
+[Luot 2] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+  [KQ] Thoi gian phan xa: 732108 us (732.108 ms)
+  [Thong ke 2 luot] Min: 732108 us | Max: 1115972 us | TB: 924040 us
+
+[Luot 3] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+  [KQ] Thoi gian phan xa: 914605 us (914.605 ms)
+  [Thong ke 3 luot] Min: 732108 us | Max: 1115972 us | TB: 920895 us
+
+[Luot 4] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+  [KQ] Thoi gian phan xa: 644304 us (644.304 ms)
+  [Thong ke 4 luot] Min: 644304 us | Max: 1115972 us | TB: 851747 us
+
+[Luot 5] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+  [KQ] Thoi gian phan xa: 492882 us (492.882 ms)
+
+  [Thong ke 5 luot] Min: 492882 us | Max: 1115972 us | TB: 779974 us
+
+[Luot 6] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+
+  [LOI] BAM SOM! Ban da nhan BTN0 truoc khi LD4 sang.
+
+[Luot 7] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  -> CHUAN BI! Cho LD4 sang roi bam BTN0 ngay...
+  [TIMEOUT] Qua 10 giay chua nhan nut.
+
+[Luot 8] Gui phim bat ky (hoac 'r' de xoa thong ke): 
+  [INFO] Da xoa lich su thong ke.
+
+[Luot 1] Gui phim bat ky (hoac 'r' de xoa thong ke): 
