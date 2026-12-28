@@ -2,7 +2,7 @@
 
 > **Đề tài:** *Thiết kế IP đo thời gian phản xạ (Reaction IP) giao tiếp AXI4-Lite trên hệ thống MicroBlaze (bật LED ngẫu nhiên, đo thời gian đến lúc nhấn nút theo đơn vị µs)*
 >
-> - **Học phần:** Thiết kế hệ thống nhúng — Học viện Kỹ thuật Mật mã (Khoa Điện tử Vi mạch, Bộ môn Điện tử Máy tính)
+> - **Học phần:** Thiết kế hệ thống nhúng — Học viện Kỹ thuật Mật mã (Khoa Điện tử Vi mạch)
 > - **Sinh viên thực hiện:** Đặng Đình Dũng (`DT070113` – `DT7A`)
 > - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 > - **Báo cáo đầy đủ (PDF):** [Bao_Cao_Thiet_Ke_He_Thong_Nhung_Reaction_IP.pdf](Bao_Cao_Thiet_Ke_He_Thong_Nhung_Reaction_IP.pdf)
