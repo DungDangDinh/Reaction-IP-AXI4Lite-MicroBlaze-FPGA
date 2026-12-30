@@ -77,11 +77,6 @@ Reaction-IP-AXI4Lite-MicroBlaze-FPGA/
         ├── fig3_10_sim_axi_vip.jpg                   # Sóng mô phỏng AXI VIP (3 PASS, 0 ERROR)
         └── fig3_17_terminal_8_turns.jpg              # Nhật ký thực nghiệm 8 lượt đo trên COM8
 ```
-
-> **Lưu ý về `sw/driver_Makefile`:** Tệp được trích từ `ip_repo/reaction_ip_1_0/drivers/reaction_ip_v1_0/src/Makefile`, đã thay danh sách wildcard mặc định (`*.c`, `*.o`) gây lỗi build BSP của Vivado/Vitis 2022.2 trên Windows bằng danh sách tường minh `LIBSOURCES=reaction_ip.c reaction_ip_selftest.c` và `OUTS=reaction_ip.o reaction_ip_selftest.o`.
-
----
-
 ## 5. Gán chân & Điều khiển / Vận hành
 
 ### 5.1. Gán chân phần cứng trên Digilent Arty A7-35T
